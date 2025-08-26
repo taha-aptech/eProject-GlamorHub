@@ -1,0 +1,340 @@
+Folder PATH listing
+Volume serial number is 8014-6512
+C:.
+³   404.php
+³   about.php
+³   appointment.php
+³   db.php
+³   dir_output.txt
+³   feedback.php
+³   footer.php
+³   gallery.php
+³   index.php
+³   nav.php
+³   price.php
+³   READ-ME.txt
+³   services.php
+³   spa-website-template.jpg
+³   team.php
+³   testimonial.php
+³   
+ÃÄÄÄcss
+³       bootstrap.min.css
+³       style.css
+³       
+ÃÄÄÄimg
+³       about.jpg
+³       about.png
+³       Acne Treatment Facial.jpg
+³       Acrylic Nails.jpg
+³       anti_aging_facial.jpg
+³       appointment.jpg
+³       arms_wax.jpg
+³       basic_facial.jpg
+³       basic_manicure.jpg
+³       basic_pedicure.jpg
+³       blow-dry.jpg
+³       Brightening Facial.jpg
+³       close-up-manicurist-painting-nails.jpg
+³       contact.jpg
+³       Curls.jpg
+³       deep_wave.jpg
+³       Detox Facial.jpg
+³       erd glammer.png
+³       face_wax.jpg
+³       facial-kit.png
+³       french_manicure.jpg
+³       full_body_wax.jpg
+³       gallery.jpg
+³       gel_polish.jpg
+³       Glutathione Facial.jpg
+³       gold_facial.jpg
+³       grooming.jpg
+³       Hair and Scalp Treatment.jpg
+³       hair treat.jpg
+³       haircut_ladies.jpg
+³       Hair_Coloring - Balayage.jpg
+³       Hair_Coloring - Roots.jpg
+³       hair_coloring_full.jpg
+³       hair_coloring_streaks.jpg
+³       hair_rebonding.jpg
+³       hydrating_facial.jpg
+³       image1.jpg
+³       image2.jpg
+³       image3.jpg
+³       image4.jpg
+³       image5.jpg
+³       image6.jpg
+³       keratin_treatment.jpg
+³       LED Light Therapy Facial.jpg
+³       legs_wax.jpg
+³       logo.png
+³       luxury_manicure.jpg
+³       luxury_pedicure.jpg
+³       Nail Art.jpg
+³       Nail Extensions.jpg
+³       Nail Polish.jpg
+³       Oxygen Facial.jpg
+³       price.jpg
+³       service.jpg
+³       spa-beauty-care-concept-beautiful-various-products-spa-set-care-spa-products-view-from.jpg
+³       ss2.png
+³       step_cut.jpg
+³       styler1.jpg
+³       styler2.jpg
+³       styler3.jpg
+³       styler4.jpg
+³       team.jpg
+³       testimonial.jpg
+³       whitening_facial.jpg
+³       
+ÃÄÄÄjs
+³       main.js
+³       
+ÃÄÄÄlib
+³   ÃÄÄÄanimate
+³   ³       animate.css
+³   ³       animate.min.css
+³   ³       
+³   ÃÄÄÄcounterup
+³   ³       counterup.min.js
+³   ³       
+³   ÃÄÄÄeasing
+³   ³       easing.js
+³   ³       easing.min.js
+³   ³       
+³   ÃÄÄÄlightbox
+³   ³   ÃÄÄÄcss
+³   ³   ³       lightbox.min.css
+³   ³   ³       
+³   ³   ÃÄÄÄimages
+³   ³   ³       close.png
+³   ³   ³       loading.gif
+³   ³   ³       next.png
+³   ³   ³       prev.png
+³   ³   ³       
+³   ³   ÀÄÄÄjs
+³   ³           lightbox.min.js
+³   ³           
+³   ÃÄÄÄowlcarousel
+³   ³   ³   LICENSE
+³   ³   ³   owl.carousel.js
+³   ³   ³   owl.carousel.min.js
+³   ³   ³   
+³   ³   ÀÄÄÄassets
+³   ³           ajax-loader.gif
+³   ³           owl.carousel.css
+³   ³           owl.carousel.min.css
+³   ³           owl.theme.default.css
+³   ³           owl.theme.default.min.css
+³   ³           owl.theme.green.css
+³   ³           owl.theme.green.min.css
+³   ³           owl.video.play.png
+³   ³           
+³   ÃÄÄÄwaypoints
+³   ³       links.php
+³   ³       waypoints.min.js
+³   ³       
+³   ÀÄÄÄwow
+³           wow.js
+³           wow.min.js
+³           
+ÃÄÄÄreceptionist
+³   ³   add_client.php
+³   ³   appointment.php
+³   ³   clients.php
+³   ³   client_history.php
+³   ³   contact_feedback.php
+³   ³   create_appointment.php
+³   ³   dashboard.php
+³   ³   edit_appointment.php
+³   ³   footer.php
+³   ³   nav.php
+³   ³   schedules.php
+³   ³   services.php
+³   ³   view_schedule.php
+³   ³   
+³   ÃÄÄÄcss
+³   ³       ruang-admin.css
+³   ³       ruang-admin.min.css
+³   ³       
+³   ÃÄÄÄfont
+³   ³       Nunito-Regular.ttf
+³   ³       OFL.txt
+³   ³       
+³   ÃÄÄÄimg
+³   ³       0629229f-116d-4341-9e92-8616f31fb988.jfif
+³   ³       0aae6b47-2d9c-4fbb-9869-479ed195074f.jfif
+³   ³       21 Exciting Diaper Raffle Prize Ideas for Your..jfif
+³   ³       4adfb269-3a23-4a00-85e5-b7a421227f30.jfif
+³   ³       5pcs Skin Care Set, Sakura Facial Kit For Women..jfif
+³   ³       72c493d2-7b69-48b5-b8ea-ff6a9b938350.jfif
+³   ³       Achieve Salon-Quality Pedicures at Home Transform..jfif
+³   ³       Acne Treatment Facial.jpg
+³   ³       Acrylic Nails.jpg
+³   ³       anti_aging_facial.jpg
+³   ³       arms_wax.jpg
+³   ³       basic_facial.jpg
+³   ³       basic_manicure.jpg
+³   ³       basic_pedicure.jpg
+³   ³       beauty-concept-with-different-products.jpg
+³   ³       blow-dry.jpg
+³   ³       Brightening Facial.jpg
+³   ³       close-up-manicurist-painting-nails.jpg
+³   ³       close-up-photo-make-up-products-grey.jpg
+³   ³       Curls.jpg
+³   ³       db6a4336-381a-4083-9b48-edcbede14113.jfif
+³   ³       deep_wave.jpg
+³   ³       Detox Facial.jpg
+³   ³       Die neue Haarpflegelinie L'Or‚al ELSEVE - Hydra..jfif
+³   ³       different-cosmetics-types-with-green-leaf-white-table.jpg
+³   ³       e015a255-3198-447b-a380-594e671219f2.jfif
+³   ³       e510cf9e-ec6a-4fcc-877b-280d1628ffa9.jfif
+³   ³       face_wax.jpg
+³   ³       facial-kit.png
+³   ³       Finishing Touch Flawless on Instagram_ _Headed..jfif
+³   ³       FOISONER Private label moisturize keratin argan..jfif
+³   ³       Formulated to moisturize the nails and skin, this..jfif
+³   ³       french_manicure.jpg
+³   ³       full_body_wax.jpg
+³   ³       gel_polish.jpg
+³   ³       Glutathione Facial.jpg
+³   ³       Gold Facial Kit Brands Available In India.jfif
+³   ³       gold_facial.jpg
+³   ³       grooming.jpg
+³   ³       Hair and Scalp Treatment.jpg
+³   ³       hair treat.jpg
+³   ³       haircut_ladies.jpg
+³   ³       Hair_Coloring - Balayage.jpg
+³   ³       Hair_Coloring - Roots.jpg
+³   ³       hair_coloring_full.jpg
+³   ³       hair_coloring_streaks.jpg
+³   ³       hair_rebonding.jpg
+³   ³       HYDRA FACIAL KIT_is facial treatment using a..jfif
+³   ³       hydrating_facial.jpg
+³   ³       Janssen Whitening Facial Kit_#glowbeauty #skincare..jfif
+³   ³       keratin_treatment.jpg
+³   ³       LED Light Therapy Facial.jpg
+³   ³       legs_wax.jpg
+³   ³       logo.png
+³   ³       luxury_manicure.jpg
+³   ³       luxury_pedicure.jpg
+³   ³       Nail Art.jpg
+³   ³       Nail Extensions.jpg
+³   ³       Nail Polish.jpg
+³   ³       Oxygen Facial.jpg
+³   ³       Save this seller _ Sign up for Store newsletter..jfif
+³   ³       Signature Services_ Gloss Sumptuous Manicure..jfif
+³   ³       spa-beauty-care-concept-beautiful-various-products-spa-set-care-spa-products-view-from.jpg
+³   ³       ss2.png
+³   ³       step_cut.jpg
+³   ³       Transform Your Hair with Keratin Hair Serum..jfif
+³   ³       Transform Your Nail Care Routine with Our 16-Piece..jfif
+³   ³       whitening_facial.jpg
+³   ³       
+³   ÀÄÄÄjs
+³       ³   ruang-admin.js
+³       ³   ruang-admin.min.js
+³       ³   
+³       ÀÄÄÄdemo
+³               chart-area-demo.js
+³               chart-bar-demo.js
+³               chart-pie-demo.js
+³               
+ÀÄÄÄscss
+    ³   bootstrap.scss
+    ³   
+    ÀÄÄÄbootstrap
+        ÀÄÄÄscss
+            ³   bootstrap-grid.scss
+            ³   bootstrap-reboot.scss
+            ³   bootstrap-utilities.scss
+            ³   bootstrap.scss
+            ³   _accordion.scss
+            ³   _alert.scss
+            ³   _badge.scss
+            ³   _breadcrumb.scss
+            ³   _button-group.scss
+            ³   _buttons.scss
+            ³   _card.scss
+            ³   _carousel.scss
+            ³   _close.scss
+            ³   _containers.scss
+            ³   _dropdown.scss
+            ³   _forms.scss
+            ³   _functions.scss
+            ³   _grid.scss
+            ³   _helpers.scss
+            ³   _images.scss
+            ³   _list-group.scss
+            ³   _mixins.scss
+            ³   _modal.scss
+            ³   _nav.scss
+            ³   _navbar.scss
+            ³   _offcanvas.scss
+            ³   _pagination.scss
+            ³   _popover.scss
+            ³   _progress.scss
+            ³   _reboot.scss
+            ³   _root.scss
+            ³   _spinners.scss
+            ³   _tables.scss
+            ³   _toasts.scss
+            ³   _tooltip.scss
+            ³   _transitions.scss
+            ³   _type.scss
+            ³   _utilities.scss
+            ³   _variables.scss
+            ³   
+            ÃÄÄÄforms
+            ³       _floating-labels.scss
+            ³       _form-check.scss
+            ³       _form-control.scss
+            ³       _form-range.scss
+            ³       _form-select.scss
+            ³       _form-text.scss
+            ³       _input-group.scss
+            ³       _labels.scss
+            ³       _validation.scss
+            ³       
+            ÃÄÄÄhelpers
+            ³       _clearfix.scss
+            ³       _colored-links.scss
+            ³       _position.scss
+            ³       _ratio.scss
+            ³       _stretched-link.scss
+            ³       _text-truncation.scss
+            ³       _visually-hidden.scss
+            ³       
+            ÃÄÄÄmixins
+            ³       _alert.scss
+            ³       _border-radius.scss
+            ³       _box-shadow.scss
+            ³       _breakpoints.scss
+            ³       _buttons.scss
+            ³       _caret.scss
+            ³       _clearfix.scss
+            ³       _color-scheme.scss
+            ³       _container.scss
+            ³       _deprecate.scss
+            ³       _forms.scss
+            ³       _gradients.scss
+            ³       _grid.scss
+            ³       _image.scss
+            ³       _list-group.scss
+            ³       _lists.scss
+            ³       _pagination.scss
+            ³       _reset-text.scss
+            ³       _resize.scss
+            ³       _table-variants.scss
+            ³       _text-truncate.scss
+            ³       _transition.scss
+            ³       _utilities.scss
+            ³       _visually-hidden.scss
+            ³       
+            ÃÄÄÄutilities
+            ³       _api.scss
+            ³       
+            ÀÄÄÄvendor
+                    _rfs.scss
+                    
